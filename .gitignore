@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Private CV PDFs, logs, spreadsheets & outputs (keep requirements.txt tracked)
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.txt
+!requirements.txt
+data/
+output/
+
+# IDE & OS artifacts
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

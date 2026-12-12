@@ -1,0 +1,9 @@
+pymupdf>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+ftfy>=6.1.0
+tqdm>=4.66.0
+
+# Optional dependencies only needed for single-PDF diagnostic functions 3A and 3E:
+# pymupdf4llm>=0.0.17
+# camelot-py[base]>=0.11.0
