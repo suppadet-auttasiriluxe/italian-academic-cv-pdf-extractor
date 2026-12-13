@@ -33,6 +33,12 @@ flowchart TD
     E --> F4["8: Parse English Participation (215 CVs -> Ente, Dal, Al)"]
 ```
 
+### Full Replication Flowchart (Anonymized)
+
+The complete operational replication diagram below documents every validation check, fallback rule, date pattern, and post-extraction QA gate across the 72,009-CV corpus *(individual CV filenames and personal contact details redacted for privacy)*:
+
+![Detailed CV Extraction Replication Flowchart (Anonymized)](docs/images/replication_flowchart_redacted.png)
+
 ---
 
 ## Extraction Summary
@@ -94,7 +100,9 @@ python src/cv_pdf_extractor.py
 ├── src/
 │   └── cv_pdf_extractor.py                  # Full 17-option CLI extraction & QA pipeline
 ├── docs/
-│   └── DATA_QUALITY_AND_EDGE_CASES.md       # Corpus audit, 7 record patterns & robustness filters
+│   ├── DATA_QUALITY_AND_EDGE_CASES.md       # Corpus audit, 7 record patterns & robustness filters
+│   └── images/
+│       └── replication_flowchart_redacted.png # Anonymized end-to-end replication flowchart
 ├── .gitignore                               # Excludes PDFs, XLSX/CSV/TXT data & Python caches
 ├── LICENSE                                  # MIT License
 ├── requirements.txt                         # Core Python dependencies
